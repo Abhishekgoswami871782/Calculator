@@ -1,0 +1,8 @@
+.display{
+  margin: 10px;
+  width: 200px;
+  font-size: 20px;
+  border: none;
+  padding: 5px;
+  box-shadow: 4px 3px 6px 2px rgb(167, 218, 250);
+}
